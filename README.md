@@ -8,6 +8,8 @@ A Claude Code plugin marketplace bundling 19 plugins, 70 skills, and 2 agents ac
 ![Claude Code](https://img.shields.io/badge/Claude_Code-marketplace-8A63D2)
 ![license](https://img.shields.io/github/license/natthasath/natthasath-marketplace)
 
+![banner](./images/banner.svg)
+
 ### ✨ Plugins
 
 | Plugin | Skills | วัตถุประสงค์ |

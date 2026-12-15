@@ -1,0 +1,9 @@
+<svg width="1280" height="400" viewBox="0 0 1280 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="400" fill="#faf9f5"/>
+  <circle cx="1150" cy="70" r="170" fill="#d97757" opacity="0.12"/>
+  <circle cx="110" cy="330" r="130" fill="#6a9bcc" opacity="0.10"/>
+  <circle cx="1180" cy="330" r="80" fill="#788c5d" opacity="0.10"/>
+  <text x="640" y="195" font-family="Poppins, Arial, sans-serif" font-size="60" font-weight="700" fill="#141413" text-anchor="middle">natthasath-marketplace</text>
+  <rect x="580" y="215" width="120" height="4" fill="#d97757"/>
+  <text x="640" y="260" font-family="Lora, Georgia, serif" font-size="22" fill="#d97757" text-anchor="middle">Claude Code plugins for PKM, planning &amp; productivity</text>
+</svg>
