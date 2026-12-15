@@ -27,7 +27,7 @@ emoji ในตารางนี้ต้องตรงกับ `references/e
 | 12 | Deployment | 🐳 | เมื่อมี | มีขั้นตอน deploy ขึ้น production เช่น Docker, CI/CD, cloud |
 | 13 | Usage | 🏆 | ✅ | ตัวอย่างการใช้งาน + code snippet |
 | 14 | Demo | 👉🏼 | เมื่อมี | มี live demo หรือ try-it-out link |
-| 15 | Screenshots | 📸 | เมื่อมี | มี UI หรือ CLI output ที่ช่วยให้เห็นภาพ |
+| 15 | Screenshots | 📸 | เมื่อผู้ใช้ขอตรงๆ เท่านั้น | **ไม่** auto-infer จากการมี UI/CLI output — เพิ่มเฉพาะตอนผู้ใช้สั่งให้เพิ่มเอง และเมื่อเพิ่มแล้วให้วางต่อจาก Features (#4) ทันที ไม่ใช่ตามเลขที่นี่ (ดูเหตุผลด้านล่าง) |
 | 16 | API Reference | 📝 | เมื่อมี | มี endpoint หรือ public function หลัก |
 | 17 | Schedule / Cron | 📅 | เมื่อมี | มีงานที่รันตามเวลา |
 | 18 | Notifications / Webhooks / Alerts | 🔔 | เมื่อมี | มีฟีเจอร์แจ้งเตือนแบบ event-driven เช่น webhook, push notification — อยู่ต่อจาก Schedule / Cron เพราะเป็น automated behavior เหมือนกัน ต่างกันแค่ทริกเกอร์ด้วยเหตุการณ์แทนเวลา |
@@ -40,6 +40,15 @@ emoji ในตารางนี้ต้องตรงกับ `references/e
 | 25 | License | 📜 | เมื่อมี | เขียนเป็นประโยคเดียวลิงก์ไปไฟล์ LICENSE ในรูปแบบตายตัว: `This project is licensed under the [{License Type}](LICENSE).` เช่น `This project is licensed under the [MIT License](LICENSE).` — โครงประโยคห้ามเปลี่ยน สลับได้แค่ `{License Type}` ตาม license จริงของโปรเจกต์ (MIT License, Apache License 2.0, GNU GPLv3 ฯลฯ) และชื่อไฟล์ที่ลิงก์ไปให้ตรงกับที่มีจริงใน repo (`LICENSE`, `LICENSE.md`, `LICENSE.txt`) |
 | 26 | Contact / Author | ✉️ | เมื่อมี | เขียนเป็น 2 บรรทัดในรูปแบบตายตัว: `**{Name}** — {Title}, {Organization}` (เว้น 2 ช่องว่างท้ายบรรทัดนี้เพื่อขึ้นบรรทัดใหม่แบบ markdown hard break) ตามด้วยบรรทัดอีเมลเปล่าๆ เช่น `**Natthasath Saksupanara** — Computer Technical Officer, NIDA` แล้วบรรทัดถัดไปคือ `natthasath.sak@gmail.com` — โครงห้ามเปลี่ยน สลับได้แค่ `{Name}`, `{Title}`, `{Organization}` และอีเมลตามข้อมูลจริงของเจ้าของ repo นั้น (ดูจาก README เดิม, git config, หรือ CODEOWNERS) ถ้าไม่มีข้อมูลจริงให้ถามผู้ใช้แทนการเดา |
 | 27 | Donate / Support / Sponsor | 🍺 | เมื่อมี | มีช่องทางรับ donate เช่น Ko-fi, Buy Me a Coffee, GitHub Sponsors |
+
+### Screenshots — exception เรื่องตำแหน่ง
+
+Screenshots (#15) เป็น section เดียวที่ไม่เรียงตามเลขที่ในตารางด้านบน: ไม่ auto-add จากการที่โปรเจกต์มี UI
+หรือ CLI output เอง ต้องให้ผู้ใช้สั่งเพิ่มตรงๆ เท่านั้น (เช่น "เพิ่ม Screenshots ให้หน่อย") — เหตุผลคือภาพหน้าจอ
+เป็นเนื้อหาที่ต้องเตรียม asset เอง การ auto-add จะทำให้มี placeholder ว่างๆ ปนอยู่ และเมื่อผู้ใช้ตั้งใจขอเพิ่ม
+จริงๆ มักอยากให้คนเห็นภาพ product ไวๆ ตั้งแต่ต้น (ต่อจากจุดขายใน Features) ไม่ใช่รอจนถึงโซน Operation — จึง
+วางต่อจาก Features (#4) เสมอแทนตำแหน่งเลข 15 ตามธรรมชาติ ถ้าใช้เกณฑ์เส้นคั่นโซนด้านล่าง ให้นับ Screenshots
+เป็นส่วนหนึ่งของโซน 1 (Orientation) แทนโซน 3 ตามตำแหน่งจริงที่มันไปอยู่ ไม่ใช่ตามเลขอ้างอิงในตาราง
 
 ## Horizontal Rule — เส้นคั่นระดับโซน
 

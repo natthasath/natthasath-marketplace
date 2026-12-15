@@ -24,7 +24,7 @@ A Claude Code plugin marketplace bundling 19 plugins, 70 skills, and 2 agents ac
 | [`obsidian`](plugins/obsidian/README.md) | 1 | คลังความรู้แบบ markdown ที่เก็บนอก repo — เริ่มจาก Cookbook เทคนิคการใช้งาน AI CLI/Tools (Claude Code CLI, Claude Design, Codex CLI, Antigravity CLI) |
 | [`productive`](plugins/productive/README.md) | 20 | เพิ่มประสิทธิภาพการทำงาน — สรุปประชุม, ดาวน์โหลด PDF, ประเมินงาน IT, สร้าง Flashcard, สัมภาษณ์แบบ Socratic stress-test, ดัดแปลง skill จากที่อื่น, เข้ารหัสไฟล์สำหรับส่งต่ออย่างปลอดภัย, วิเคราะห์ Single Point of Failure, วางแผนรับมือสถานการณ์หน้างาน, บันทึก event ลง Google Calendar, ดูแลลิสต์หนังสือ (อยากได้/ซื้อแล้ว) จาก SE-ED/Naiin, ร่าง/rewrite ข้อความประชาสัมพันธ์ตามระดับความเป็นทางการและเจตนา, ชวนคิดวิเคราะห์แบบโสเครตีสด้วยการถามคำถามนำทาง และเขียนคู่มือติดตั้ง/ตั้งค่าแบบสั้นกระชับสไตล์ quick-reference |
 | [`projects`](plugins/projects/README.md) | 15 | จัดการ development project — scaffold workflow ตั้งแต่ setup จนถึง ship |
-| [`refactor`](plugins/refactor/README.md) | 5 | ปรับปรุงโครงสร้างไฟล์ — Docker, Shell Script, README และโครงสร้าง command ของ CLI tool |
+| [`refactor`](plugins/refactor/README.md) | 5 | ปรับปรุงโครงสร้างไฟล์ — Docker, Shell Script, README (พร้อม banner image อัตโนมัติ) และโครงสร้าง command ของ CLI tool |
 | [`roleplay`](plugins/roleplay/README.md) | 4 | จำลองบทบาทเพื่อฝึกทักษะ — สัมภาษณ์งาน, สอบสวน, กลยุทธ์ และภาษาอังกฤษ |
 | [`session`](plugins/session/README.md) | 2 | จัดการ Session ของ Claude Code — ตั้งชื่อ บันทึกจุดประสงค์ และเขียนเอกสารส่งไม้ต่อตอนจบ session |
 | [`social`](plugins/social/README.md) | 2 | สร้างโพสต์โซเชียลมีเดีย — Facebook และ LinkedIn |

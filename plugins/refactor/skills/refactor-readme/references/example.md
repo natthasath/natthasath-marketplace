@@ -15,6 +15,8 @@ Keycloak is an open-source identity and access management solution providing Sin
 ![version](https://img.shields.io/github/v/release/{owner}/{repo})
 ![license](https://img.shields.io/github/license/{owner}/{repo})
 
+![banner](./images/banner.svg)
+
 ### 🚀 Setup
 
 ```shell
@@ -51,8 +53,8 @@ docker-compose up -d
 
 เลือกเฉพาะที่มีเนื้อหาจริง ตัด section ว่างทิ้ง แต่ถ้ามี ให้เรียงตาม flow ของคนที่เพิ่งเจอ repo:
 
-1. `# 🎉 {Title}` + intro paragraph + badges
-2. `### ✨ Features` — จุดขายสั้น ๆ เป็น bullet (ถ้ามี)
+1. `# 🎉 {Title}` + intro paragraph + badges + `![banner](./images/banner.svg)` (เฉพาะ Main/Root README)
+2. `### ✨ Features` — จุดขายสั้น ๆ เป็น bullet (ถ้ามี) — ถ้าผู้ใช้ขอ Screenshots ด้วย ให้แทรกต่อจากตรงนี้
 3. `### ✅ Requirements` — สิ่งที่ต้องมีก่อน
 4. `### 🚀 Setup` — ขั้นตอนติดตั้ง
 5. `### ⚙️ Configuration` — env / config ที่ต้องตั้ง

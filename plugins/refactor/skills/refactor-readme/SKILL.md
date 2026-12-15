@@ -58,6 +58,8 @@ section order และ `references/example.md` เพื่อดู benchmark 
 
 ![build](...) ![version](...) ![license](...)
 
+![banner](./images/banner.svg)
+
 ### {emoji} {Section}
 {เนื้อหา — code block / table / bullet}
 
@@ -70,8 +72,13 @@ section order และ `references/example.md` เพื่อดู benchmark 
 2. **Intro** — 1-3 ประโยค **ภาษาอังกฤษ** บอกว่ามันคืออะไรและแก้ปัญหาอะไร (ดู tone จาก example)
 3. **ก่อนใส่ badge ต้องเช็ค repo visibility ก่อนเสมอ** — dynamic badge ที่พึ่ง GitHub API (build status, release version, license, stars, last commit, open issues, Codecov) จะขึ้น "repo not found" ถ้า repo เป็น **private** เพราะ shields.io เรียก public API แบบไม่มี auth ไม่เห็นข้อมูล private repo วิธีเช็คและว่าควรทำยังไงต่อ ดูที่ `references/emoji.md` หัวข้อ "Public vs Private Repo"
 4. **Badges** — วาง shields.io ใต้ intro ตามลำดับ 6 กลุ่มใน `references/emoji.md` (Project Health → Release → Compatibility → Distribution → License → Community/Activity) ใส่เฉพาะกลุ่มที่มีข้อมูลจริงของโปรเจกต์นั้นรองรับ ข้ามกลุ่มที่ไม่เกี่ยวไปเลย — ตัวอย่างในโครงด้านบนเป็นแค่ 3 กลุ่มตัวอย่าง ไม่ใช่ชุดตายตัว
-5. **Sections** — ใช้ `### {emoji} {ชื่อ}` **ภาษาอังกฤษเท่านั้น** โดยเลือก emoji จาก `references/emoji.md` ตามความหมายของ section เสมอ ไม่สุ่ม
-6. **เรียง section** ตามลำดับใน `references/structure.md` — ตัด section ที่ไม่มีเนื้อหาจริงทิ้ง ไม่ต้องใส่ placeholder ว่าง
+5. **Banner image — ใส่ทุกครั้งที่จัด Main/Root README** (เฉพาะ Main/Root เท่านั้น ไม่ใช้กับ Sub-folder README ด้วยเหตุผลเดียวกับ badge: sub-folder README เป็น reference lookup ไม่ใช่ landing page ที่ต้องมี branding) วางไว้บรรทัดถัดจาก badges เสมอ ก่อน section แรก — ไม่ใช่ตัวเลือกที่ข้ามได้:
+   - คัดลอก `assets/banner-template.svg` แล้วแทนที่ `{{TITLE}}` ด้วยชื่อโปรเจกต์ (ข้อความเดียวกับ H1 แต่ไม่มี emoji) และ `{{TAGLINE}}` ด้วยสรุป 1 บรรทัดสั้นๆ (ดึงใจความจาก intro ย่อให้พอดีช่อง ประมาณ 40-60 ตัวอักษร)
+   - เขียนผลลัพธ์เป็นไฟล์ `images/banner.svg` **ที่ root ของ project เสมอ** (ระดับเดียวกับ `package.json` / `.git` / ไฟล์ README หลักของ repo) — ไม่ใช่ที่อยู่สัมพัทธ์กับตำแหน่งไฟล์ README ที่กำลังแก้ ถ้า README หลักไม่ได้อยู่ที่ root จริงๆ (เคสแปลก) ให้ยังอ้างอิง path เป็น `./images/banner.svg` ในไฟล์ markdown แต่ต้องวางไฟล์จริงไว้ที่ root ของ project เสมอ สร้างโฟลเดอร์ `images/` ก่อนถ้ายังไม่มี
+   - ถ้า `images/banner.svg` มีอยู่แล้ว ให้เปิดดูก่อน — ถ้าโครง SVG ยังมาจาก template นี้ (มี `linearGradient id="bg"` และ `<text>` 2 บรรทัด) เขียนทับได้เลย แต่ถ้าหน้าตาแตกต่างชัดเจน (ดูเหมือนถูกแก้เองหรือมาจากที่อื่น) ให้ถามผู้ใช้ก่อนเขียนทับ ตามหลักการเดียวกับ Core Rule 2
+   - แทรกเป็นบรรทัด `![banner](./images/banner.svg)` เดี่ยวๆ เว้นบรรทัดว่างทั้งบนและล่าง
+6. **Sections** — ใช้ `### {emoji} {ชื่อ}` **ภาษาอังกฤษเท่านั้น** โดยเลือก emoji จาก `references/emoji.md` ตามความหมายของ section เสมอ ไม่สุ่ม
+7. **เรียง section** ตามลำดับใน `references/structure.md` — ตัด section ที่ไม่มีเนื้อหาจริงทิ้ง ไม่ต้องใส่ placeholder ว่าง **ยกเว้น Screenshots (#15)**: เพิ่ม section นี้เฉพาะตอนที่ผู้ใช้ขอให้เพิ่มตรงๆ เท่านั้น (ห้าม auto-infer เองจากการที่โปรเจกต์มี UI/CLI output) และเมื่อเพิ่มแล้วให้วางต่อจาก Features (#4) ทันที ไม่ใช่ตามตำแหน่งเลขที่ในตาราง — รายละเอียดดู `references/structure.md`
 
 **ทำไม header ต้องเป็น English:** header คือสิ่งแรกที่ GitHub visitor เห็น — English ทำให้ repo ดู professional และ accessible กับ audience ที่กว้างกว่า ส่วนเนื้อหาใน table / bullet ยังใช้ภาษาตาม context ของโปรเจกต์ได้
 
@@ -102,6 +109,8 @@ section order และ `references/example.md` เพื่อดู benchmark 
 - [ ] ระบุระดับ Main/Sub-folder ถูกต้องแล้ว (ขั้นตอน 3) และใช้ template ตรงระดับ
 - [ ] เนื้อหาเดิมทั้งหมด (command, endpoint, config) ยังอยู่ครบ ไม่มีอะไรหายไปจากการจัดระเบียบ
 - [ ] Header/Section เป็นภาษาอังกฤษตามกฎ, badge ผ่านการเช็ค repo visibility แล้ว (ถ้ามี)
+- [ ] ถ้าเป็น Main/Root README: มีไฟล์ `images/banner.svg` ที่ root ของ project และบรรทัด `![banner](./images/banner.svg)` ต่อจาก badges แล้วเสมอ (ไม่เขียนทับ banner เดิมที่ไม่ได้มาจาก template นี้โดยไม่ถามก่อน)
+- [ ] Screenshots section (ถ้ามี) ถูกเพิ่มเพราะผู้ใช้ขอตรงๆ เท่านั้น และอยู่ต่อจาก Features ไม่ใช่ตามเลขที่ในตาราง
 
 ถ้าข้อไหนไม่ผ่าน ให้แก้หรือถามผู้ใช้ก่อน ห้ามเขียนทับไฟล์จนกว่าจะผ่านครบทุกข้อ หลังเขียนไฟล์เสร็จ สรุปสั้นๆ
 1-2 บรรทัดในแชทว่าปรับอะไรไปบ้าง (เช่น "restructured 4 sections, added emoji convention, converted
@@ -109,9 +118,10 @@ config to table") ไม่ต้องแปะเนื้อหาไฟล�
 
 ## Supporting files
 - `references/emoji.md` — mapping ระหว่าง section กับ emoji ที่ต้องใช้ และ badges มาตรฐาน
-- `references/structure.md` — ลำดับ section, language rules และ progressive disclosure guidance
+- `references/structure.md` — ลำดับ section, language rules, progressive disclosure guidance และกฎการวาง Screenshots
 - `references/callout.md` — เกณฑ์เลือกชนิด callout (GitHub Alert) และกฎว่าเมื่อไหร่ **ไม่ควร** ใส่
 - `references/example.md` — ตัวอย่าง README ที่ refactor แล้ว ใช้เป็น benchmark ของ tone และโครงสร้าง
+- `assets/banner-template.svg` — template banner ขนาด 1280x400 มี placeholder `{{TITLE}}`/`{{TAGLINE}}` คัดลอกไปแทนที่แล้วเขียนเป็น `images/banner.svg` ที่ root ของ project เสมอ (เฉพาะ Main/Root README)
 
 ## Edge cases
 - **เนื้อหาที่แปะมาไม่ใช่ของไฟล์ README.md ที่มีอยู่ในโปรเจกต์ปัจจุบัน** — เช่น ผู้ใช้กำลังทำงานอยู่ใน
