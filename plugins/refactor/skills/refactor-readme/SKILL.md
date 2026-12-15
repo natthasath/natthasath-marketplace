@@ -78,7 +78,7 @@ section order และ `references/example.md` เพื่อดู benchmark 
    - ถ้า `images/banner.svg` มีอยู่แล้ว ให้เปิดดูก่อน — ถ้าโครง SVG ยังมาจาก template นี้ (มี `linearGradient id="bg"` และ `<text>` 2 บรรทัด) เขียนทับได้เลย แต่ถ้าหน้าตาแตกต่างชัดเจน (ดูเหมือนถูกแก้เองหรือมาจากที่อื่น) ให้ถามผู้ใช้ก่อนเขียนทับ ตามหลักการเดียวกับ Core Rule 2
    - แทรกเป็นบรรทัด `![banner](./images/banner.svg)` เดี่ยวๆ เว้นบรรทัดว่างทั้งบนและล่าง
 6. **Sections** — ใช้ `### {emoji} {ชื่อ}` **ภาษาอังกฤษเท่านั้น** โดยเลือก emoji จาก `references/emoji.md` ตามความหมายของ section เสมอ ไม่สุ่ม
-7. **เรียง section** ตามลำดับใน `references/structure.md` — ตัด section ที่ไม่มีเนื้อหาจริงทิ้ง ไม่ต้องใส่ placeholder ว่าง **ยกเว้น Screenshots (#15)**: เพิ่ม section นี้เฉพาะตอนที่ผู้ใช้ขอให้เพิ่มตรงๆ เท่านั้น (ห้าม auto-infer เองจากการที่โปรเจกต์มี UI/CLI output) และเมื่อเพิ่มแล้วให้วางต่อจาก Features (#4) ทันที ไม่ใช่ตามตำแหน่งเลขที่ในตาราง — รายละเอียดดู `references/structure.md`
+7. **เรียง section** ตามลำดับใน `references/structure.md` — ตัด section ที่ไม่มีเนื้อหาจริงทิ้ง ไม่ต้องใส่ placeholder ว่าง **ยกเว้น Screenshots (#15)**: เพิ่ม section นี้เฉพาะตอนที่ผู้ใช้ขอให้เพิ่มตรงๆ เท่านั้น (ห้าม auto-infer เองจากการที่โปรเจกต์มี UI/CLI output) และเมื่อเพิ่มแล้วให้วางต่อจาก Features (#4) ทันที ไม่ใช่ตามตำแหน่งเลขที่ในตาราง — ไฟล์ภาพเก็บที่ `images/` ที่ root ของ project โฟลเดอร์เดียวกับ `banner.svg` ใส่ได้สูงสุด 3 รูป (`screenshot-1.{ext}` ถึง `screenshot-3.{ext}`) รายละเอียดดู `references/structure.md`
 
 **ทำไม header ต้องเป็น English:** header คือสิ่งแรกที่ GitHub visitor เห็น — English ทำให้ repo ดู professional และ accessible กับ audience ที่กว้างกว่า ส่วนเนื้อหาใน table / bullet ยังใช้ภาษาตาม context ของโปรเจกต์ได้
 
@@ -110,7 +110,7 @@ section order และ `references/example.md` เพื่อดู benchmark 
 - [ ] เนื้อหาเดิมทั้งหมด (command, endpoint, config) ยังอยู่ครบ ไม่มีอะไรหายไปจากการจัดระเบียบ
 - [ ] Header/Section เป็นภาษาอังกฤษตามกฎ, badge ผ่านการเช็ค repo visibility แล้ว (ถ้ามี)
 - [ ] ถ้าเป็น Main/Root README: มีไฟล์ `images/banner.svg` ที่ root ของ project และบรรทัด `![banner](./images/banner.svg)` ต่อจาก badges แล้วเสมอ (ไม่เขียนทับ banner เดิมที่ไม่ได้มาจาก template นี้โดยไม่ถามก่อน)
-- [ ] Screenshots section (ถ้ามี) ถูกเพิ่มเพราะผู้ใช้ขอตรงๆ เท่านั้น และอยู่ต่อจาก Features ไม่ใช่ตามเลขที่ในตาราง
+- [ ] Screenshots section (ถ้ามี) ถูกเพิ่มเพราะผู้ใช้ขอตรงๆ เท่านั้น อยู่ต่อจาก Features ไม่ใช่ตามเลขที่ในตาราง ไฟล์ภาพอยู่ใน `images/` ที่ root โฟลเดอร์เดียวกับ banner และไม่เกิน 3 รูป
 
 ถ้าข้อไหนไม่ผ่าน ให้แก้หรือถามผู้ใช้ก่อน ห้ามเขียนทับไฟล์จนกว่าจะผ่านครบทุกข้อ หลังเขียนไฟล์เสร็จ สรุปสั้นๆ
 1-2 บรรทัดในแชทว่าปรับอะไรไปบ้าง (เช่น "restructured 4 sections, added emoji convention, converted
