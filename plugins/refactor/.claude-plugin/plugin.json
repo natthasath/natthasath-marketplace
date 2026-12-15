@@ -1,7 +1,7 @@
 {
   "name": "refactor",
-  "version": "0.7.1",
-  "description": "Plugin รวม Skills สำหรับ Refactor และปรับปรุงโครงสร้างไฟล์ ครอบคลุม Dockerfile, Docker Compose, Shell Script, README (รวม banner image อัตโนมัติ) และโครงสร้าง command ของ CLI tool",
+  "version": "0.7.2",
+  "description": "Plugin รวม Skills สำหรับ Refactor และปรับปรุงโครงสร้างไฟล์ ครอบคลุม Dockerfile, Docker Compose, Shell Script, README (รวม banner image อัตโนมัติ และ screenshots สูงสุด 3 รูปในโฟลเดอร์ images/ เดียวกัน) และโครงสร้าง command ของ CLI tool",
   "author": {
     "name": "natthasath"
   },

@@ -23,7 +23,7 @@
     },
     {
       "name": "refactor",
-      "description": "Plugin รวม Skills สำหรับ Refactor และปรับปรุงโครงสร้างไฟล์ ครอบคลุม Dockerfile, Docker Compose, Shell Script, README (รวม banner image อัตโนมัติ) และโครงสร้าง command ของ CLI tool",
+      "description": "Plugin รวม Skills สำหรับ Refactor และปรับปรุงโครงสร้างไฟล์ ครอบคลุม Dockerfile, Docker Compose, Shell Script, README (รวม banner image อัตโนมัติ และ screenshots สูงสุด 3 รูปในโฟลเดอร์ images/ เดียวกัน) และโครงสร้าง command ของ CLI tool",
       "source": "./plugins/refactor",
       "category": "development",
       "keywords": ["refactor", "dockerfile", "docker-compose", "shell-script", "readme", "markdown", "documentation", "callout", "admonition", "github-alert", "section-order", "horizontal-rule", "banner", "svg", "branding", "og-image", "screenshots", "devops", "best-practices", "cli", "command-design", "help", "clap", "cobra", "click", "commander", "cross-platform"]
